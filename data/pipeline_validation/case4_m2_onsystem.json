@@ -1,0 +1,266 @@
+[
+    {
+        "id": 2,
+        "longitude": 131.3762543,
+        "latitude": 34.01236911,
+        "location_area": "Kirara Grass field",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 19,
+        "longitude": 131.3763365,
+        "latitude": 34.01337544,
+        "location_area": "Kirara Grass field",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 26,
+        "longitude": 131.3770156,
+        "latitude": 34.01368737,
+        "location_area": "Kirara Grass field",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 35,
+        "longitude": 131.3777515,
+        "latitude": 34.01408985,
+        "location_area": "Kirara Grass field",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 533,
+        "longitude": 131.3117412,
+        "latitude": 34.00968551,
+        "location_area": "Golf Grass",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 537,
+        "longitude": 131.3164324,
+        "latitude": 34.00964447,
+        "location_area": "Golf Grass",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 550,
+        "longitude": 131.3181352,
+        "latitude": 34.0137818,
+        "location_area": "Golf Grass",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 551,
+        "longitude": 131.3164529,
+        "latitude": 34.01318001,
+        "location_area": "Golf Grass",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 622,
+        "longitude": 131.29989,
+        "latitude": 34.00691589,
+        "location_area": "Forest",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 646,
+        "longitude": 131.30692,
+        "latitude": 34.00754504,
+        "location_area": "Forest",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 625,
+        "longitude": 131.3083698,
+        "latitude": 34.00832463,
+        "location_area": "Forest",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 634,
+        "longitude": 131.3229564,
+        "latitude": 34.00936409,
+        "location_area": "Forest",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 640,
+        "longitude": 131.3209596,
+        "latitude": 34.01919794,
+        "location_area": "Forest",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 713,
+        "longitude": 131.2908248,
+        "latitude": 33.93454458,
+        "location_area": "Grassland of Ube airport",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 721,
+        "longitude": 131.2915701,
+        "latitude": 33.93594333,
+        "location_area": "Grassland of Ube airport",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 733,
+        "longitude": 131.2876871,
+        "latitude": 33.93442577,
+        "location_area": "Grassland of Ube airport",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 744,
+        "longitude": 131.2798886,
+        "latitude": 33.93265437,
+        "location_area": "Grassland of Ube airport",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 747,
+        "longitude": 131.2774367,
+        "latitude": 33.93320523,
+        "location_area": "Grassland of Ube airport",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 855,
+        "longitude": 131.2826537,
+        "latitude": 33.93347526,
+        "location_area": "Runway asfalt",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 860,
+        "longitude": 131.2858185,
+        "latitude": 33.93330245,
+        "location_area": "Runway asfalt",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 875,
+        "longitude": 131.2885349,
+        "latitude": 33.93572191,
+        "location_area": "Runway asfalt",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 879,
+        "longitude": 131.2856888,
+        "latitude": 33.93482001,
+        "location_area": "Runway asfalt",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1009,
+        "longitude": 131.3673403,
+        "latitude": 34.00854885,
+        "location_area": "Parking",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1010,
+        "longitude": 131.3677508,
+        "latitude": 34.00914292,
+        "location_area": "Parking",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1011,
+        "longitude": 131.3682044,
+        "latitude": 34.00956686,
+        "location_area": "Parking",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1012,
+        "longitude": 131.3678561,
+        "latitude": 34.00985309,
+        "location_area": "Parking",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1023,
+        "longitude": 131.374002,
+        "latitude": 34.00970728,
+        "location_area": "Parking",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1024,
+        "longitude": 131.3759732,
+        "latitude": 34.00828152,
+        "location_area": "Parking",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1158,
+        "longitude": 131.2861776,
+        "latitude": 33.95040341,
+        "location_area": "Tokiwa lake",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1162,
+        "longitude": 131.2832613,
+        "latitude": 33.9530821,
+        "location_area": "Tokiwa lake",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1167,
+        "longitude": 131.2854431,
+        "latitude": 33.95593361,
+        "location_area": "Tokiwa lake",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1168,
+        "longitude": 131.2850759,
+        "latitude": 33.95751059,
+        "location_area": "Tokiwa lake",
+        "num_tiles": 0,
+        "source_tiles": []
+    },
+    {
+        "id": 1172,
+        "longitude": 131.2890291,
+        "latitude": 33.96051331,
+        "location_area": "Tokiwa lake",
+        "num_tiles": 0,
+        "source_tiles": []
+    }
+]

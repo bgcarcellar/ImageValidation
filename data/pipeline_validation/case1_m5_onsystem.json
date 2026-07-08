@@ -1,0 +1,466 @@
+[
+    {
+        "id": 2,
+        "longitude": 131.3762543,
+        "latitude": 34.01236911,
+        "location_area": "Kirara Grass field",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 19,
+        "longitude": 131.3763365,
+        "latitude": 34.01337544,
+        "location_area": "Kirara Grass field",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 26,
+        "longitude": 131.3770156,
+        "latitude": 34.01368737,
+        "location_area": "Kirara Grass field",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 35,
+        "longitude": 131.3777515,
+        "latitude": 34.01408985,
+        "location_area": "Kirara Grass field",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 533,
+        "longitude": 131.3117412,
+        "latitude": 34.00968551,
+        "location_area": "Golf Grass",
+        "blue": 0.0704,
+        "green": 0.0974,
+        "near infrared": 0.33190000000000003,
+        "red": 0.0952,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 537,
+        "longitude": 131.3164324,
+        "latitude": 34.00964447,
+        "location_area": "Golf Grass",
+        "blue": 0.0772,
+        "green": 0.09770000000000001,
+        "near infrared": 0.37070000000000003,
+        "red": 0.0913,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 550,
+        "longitude": 131.3181352,
+        "latitude": 34.0137818,
+        "location_area": "Golf Grass",
+        "blue": 0.0824,
+        "green": 0.111,
+        "near infrared": 0.3814,
+        "red": 0.1109,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 551,
+        "longitude": 131.3164529,
+        "latitude": 34.01318001,
+        "location_area": "Golf Grass",
+        "blue": 0.07740000000000001,
+        "green": 0.101,
+        "near infrared": 0.3431,
+        "red": 0.0913,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 622,
+        "longitude": 131.29989,
+        "latitude": 34.00691589,
+        "location_area": "Forest",
+        "blue": 0.0442,
+        "green": 0.0507,
+        "near infrared": 0.2515,
+        "red": 0.0363,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 646,
+        "longitude": 131.30692,
+        "latitude": 34.00754504,
+        "location_area": "Forest",
+        "blue": 0.0492,
+        "green": 0.0648,
+        "near infrared": 0.3038,
+        "red": 0.0458,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 625,
+        "longitude": 131.3083698,
+        "latitude": 34.00832463,
+        "location_area": "Forest",
+        "blue": 0.0495,
+        "green": 0.0461,
+        "near infrared": 0.1653,
+        "red": 0.0383,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 634,
+        "longitude": 131.3229564,
+        "latitude": 34.00936409,
+        "location_area": "Forest",
+        "blue": 0.0448,
+        "green": 0.056100000000000004,
+        "near infrared": 0.268,
+        "red": 0.039,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 640,
+        "longitude": 131.3209596,
+        "latitude": 34.01919794,
+        "location_area": "Forest",
+        "blue": 0.0444,
+        "green": 0.046900000000000004,
+        "near infrared": 0.1691,
+        "red": 0.0381,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 713,
+        "longitude": 131.2908248,
+        "latitude": 33.93454458,
+        "location_area": "Grassland of Ube airport",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 721,
+        "longitude": 131.2915701,
+        "latitude": 33.93594333,
+        "location_area": "Grassland of Ube airport",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 733,
+        "longitude": 131.2876871,
+        "latitude": 33.93442577,
+        "location_area": "Grassland of Ube airport",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 744,
+        "longitude": 131.2798886,
+        "latitude": 33.93265437,
+        "location_area": "Grassland of Ube airport",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 2,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SFC",
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 747,
+        "longitude": 131.2774367,
+        "latitude": 33.93320523,
+        "location_area": "Grassland of Ube airport",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 2,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SFC",
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 855,
+        "longitude": 131.2826537,
+        "latitude": 33.93347526,
+        "location_area": "Runway asfalt",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 860,
+        "longitude": 131.2858185,
+        "latitude": 33.93330245,
+        "location_area": "Runway asfalt",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 875,
+        "longitude": 131.2885349,
+        "latitude": 33.93572191,
+        "location_area": "Runway asfalt",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 879,
+        "longitude": 131.2856888,
+        "latitude": 33.93482001,
+        "location_area": "Runway asfalt",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1009,
+        "longitude": 131.3673403,
+        "latitude": 34.00854885,
+        "location_area": "Parking",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1010,
+        "longitude": 131.3677508,
+        "latitude": 34.00914292,
+        "location_area": "Parking",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1011,
+        "longitude": 131.3682044,
+        "latitude": 34.00956686,
+        "location_area": "Parking",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1012,
+        "longitude": 131.3678561,
+        "latitude": 34.00985309,
+        "location_area": "Parking",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1023,
+        "longitude": 131.374002,
+        "latitude": 34.00970728,
+        "location_area": "Parking",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1024,
+        "longitude": 131.3759732,
+        "latitude": 34.00828152,
+        "location_area": "Parking",
+        "blue": null,
+        "green": null,
+        "near infrared": null,
+        "red": null,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1158,
+        "longitude": 131.2861776,
+        "latitude": 33.95040341,
+        "location_area": "Tokiwa lake",
+        "blue": 0.040400000000000005,
+        "green": 0.0386,
+        "near infrared": 0.017,
+        "red": 0.0253,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1162,
+        "longitude": 131.2832613,
+        "latitude": 33.9530821,
+        "location_area": "Tokiwa lake",
+        "blue": 0.0412,
+        "green": 0.038700000000000005,
+        "near infrared": 0.017400000000000002,
+        "red": 0.025400000000000002,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1167,
+        "longitude": 131.2854431,
+        "latitude": 33.95593361,
+        "location_area": "Tokiwa lake",
+        "blue": 0.0395,
+        "green": 0.0414,
+        "near infrared": 0.028200000000000003,
+        "red": 0.0275,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1168,
+        "longitude": 131.2850759,
+        "latitude": 33.95751059,
+        "location_area": "Tokiwa lake",
+        "blue": 0.0407,
+        "green": 0.041600000000000005,
+        "near infrared": 0.026600000000000002,
+        "red": 0.027,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    },
+    {
+        "id": 1172,
+        "longitude": 131.2890291,
+        "latitude": 33.96051331,
+        "location_area": "Tokiwa lake",
+        "blue": 0.0478,
+        "green": 0.0522,
+        "near infrared": 0.0329,
+        "red": 0.033100000000000004,
+        "num_tiles": 1,
+        "source_tiles": [
+            "m5_m4_m3_m2_m1_P1_20241219_021032_93_24f2_3B_AnalyticMS_8b_clip_52SGC"
+        ]
+    }
+]
