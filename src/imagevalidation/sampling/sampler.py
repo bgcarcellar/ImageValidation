@@ -10,6 +10,7 @@ from pathlib import Path
 
 from imagevalidation.geometry.coordinates import find_candidate_tiles
 from imagevalidation.io.stac_reader import discover_items
+from imagevalidation.io.folder_reader import discover_folder
 from imagevalidation.models.ground_point import GroundPoint
 from imagevalidation.models.tile import Tile
 from imagevalidation.sampling.raster import TileSample, sample_tile
@@ -20,9 +21,44 @@ class Sampler:
     High-level sampling engine.
     """
 
-    def __init__(self, image_folder: str | Path):
+    def __init__(
+        self,
+        image_folder: str | Path,
+        reader: str = "stac",
+    ):
+        """
+        Parameters
+        ----------
+        image_folder : str | Path
+            Folder containing the imagery.
 
-        self.tiles: list[Tile] = discover_items(image_folder)
+        reader : str
+            Image reader to use.
+
+            Supported values:
+                - "stac"
+                - "folder"
+        """
+
+        if reader.lower() == "stac":
+
+            self.tiles = discover_items(
+                image_folder
+            )
+
+        elif reader.lower() == "folder":
+
+            self.tiles = discover_folder(
+                image_folder
+            )
+
+        else:
+
+            raise ValueError(
+                f"Unsupported reader '{reader}'. "
+                "Supported readers are: "
+                "'stac', 'folder'."
+            )
 
     # -------------------------------------------------------------------------
     # Public API

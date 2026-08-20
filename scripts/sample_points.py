@@ -28,8 +28,7 @@ def main():
 
     parser = argparse.ArgumentParser(
         description=(
-            "Sample ground validation points from a folder "
-            "containing STAC Items."
+            "Sample ground validation points from satellite imagery."
         )
     )
 
@@ -42,7 +41,7 @@ def main():
     parser.add_argument(
         "image_folder",
         type=Path,
-        help="Folder containing STAC metadata and raster bands.",
+        help="Folder containing the satellite imagery.",
     )
 
     parser.add_argument(
@@ -50,14 +49,27 @@ def main():
         type=Path,
         help="Output JSON file.",
     )
+    
+    parser.add_argument(
+        "--reader",
+        choices=["stac", "folder"],
+        default="stac",
+        help=(
+            "Image reader to use "
+            "(default: stac)."
+        ),
+    )
 
     args = parser.parse_args()
 
     print("Loading ground points...")
     points = load_ground_points(args.ground_truth)
 
-    print("Loading STAC Items...")
-    sampler = Sampler(args.image_folder)
+    print(f"Loading imagery using '{args.reader}' reader...")
+    sampler = Sampler(
+        image_folder=args.image_folder,
+        reader=args.reader,
+    )
     print(f"Loaded {len(sampler.tiles)} tiles")
 
     for tile in sampler.tiles:
